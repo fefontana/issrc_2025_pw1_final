@@ -1,0 +1,38 @@
+[ 
+    {
+        "id_mov": 1, 
+        "id_cuenta": 1,
+        "monto": 2000, 
+        "detalle": "Deposito Efectivo"
+    },  
+    {
+        "id_mov": 2, 
+        "id_cuenta": 1,
+        "monto": -500,
+        "detalle": "Compra Supermercado"
+    },
+    {
+        "id_mov": 3,
+        "id_cuenta": 2,
+        "monto": -1500,
+        "detalle": "Pago Alquiler"
+    }, 
+    {
+        "id_mov": 4,
+        "id_cuenta": 2,
+        "monto": -200,
+        "detalle": "Servicio Luz"
+    },
+    {
+        "id_mov": 5,
+        "id_cuenta": 4,
+        "monto": 5000,
+        "detalle": "Bono Sueldo"
+    }, 
+    {
+        "id_mov": 6,
+        "id_cuenta": 4,
+        "monto": -1000,
+        "detalle": "Tarjeta Crédito"
+    }
+]

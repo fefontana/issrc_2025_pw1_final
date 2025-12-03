@@ -18,6 +18,9 @@ body {
   margin-top: 30px;
 }
 
+
+
+
 .tarjeta-peli {
   background: white;
   border-radius: 12px;
@@ -86,4 +89,21 @@ body {
     color: #d4a017;
     font-weight: bold;
     margin-top: 8px;
+}
+
+
+/* --------- exame final - homebanking -------- */
+.grid-cuentas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.tarjeta-cuenta {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.2s ease;
 }

@@ -1,9 +1,23 @@
 import { useState } from 'react'
 import './App.css'
 //import peliculasData from "./peliculas-v2.js";
+import cuentas from "./db/cuentas.json";
+// Cuentas (Clientes)
+// CUENTA id 3 NO DEBE MOSTRARSE porque esta enb false la prop activa
+
+import movimientos from "./db/movimientos.json";
+
+import TarjetaCuenta from "./TarjetaCuenta.jsx"
+
+// Movimientos o transacciones
+// Juan Perez: 5000 + 2000 - 500 = 6500 (Positivo, Normal)
+// Maria Gonzalez: 1000 - 1500 - 200 = -700 (Rojo, Deudor)
+// Ana Martinez: 12000 + 5000 - 1000 = 16000 (VIP Preferencial)
+// La cuenta 3 no tiene movimientos aqui, pero igual no se muestra por estar inactiva.
+
 import peliculasData from "./db/peliculas-v1.json";
 import TarjetaPeli from "./TarjetaPeli.jsx"
-import SaludoComponent from "./SaludoComponent.jsx"
+
 
 function App() {
   const [count, setCount] = useState(0)
@@ -11,12 +25,28 @@ function App() {
   return (
     <>
       <div>
-        <p>Examen programacion web 1 - ISSRC 2025</p>
+        <p>Examen final programacion web 1 - ISSRC 2025</p>
         <p>Prof. Pablo Arona - Estud. Fernando Fontana</p>
       </div>
 
     <div className="contenedor-catalogo">
-      <h1>Peliculas</h1>
+
+      <h1>Panel de Estado de Cuentas (Home Banking)</h1>
+      <div className="grid-cuentas">
+        {cuentas
+          .filter((cuenta) => cuenta.activa)   // Solo las visibles
+          .map((cuenta) => (
+            <TarjetaCuenta
+ 
+              titular={cuenta.titular}
+
+            />
+          ))}
+
+
+
+      </div>
+
 
       <div className="grid-peliculas">
         {peliculasData

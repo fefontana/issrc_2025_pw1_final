@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1, 
+    "titular": "Juan Pérez", 
+    "tipo": "Caja de Ahorro", 
+    "saldo_base": 5000, 
+    "cbu": "000012340000", 
+    "alias": "JUAN.PEREZ.CA", 
+    "activa": true 
+  },
+  {
+    "id": 2, 
+    "titular": "Maria Gonzalez", 
+    "tipo": "Cuenta Corriente", 
+    "saldo_base": 1000, 
+    "cbu": "000056780000", 
+    "alias": "MARIA.NEGOCIO", 
+    "activa": true 
+  },
+  {
+    "id": 3, 
+    "titular": "Carlos Lopez", 
+    "tipo": "Caja de Ahorro", 
+    "saldo_base": 0, 
+    "cbu": "000099990000", 
+    "alias": "CARLOS.AHORRO", 
+    "activa": false
+  },
+  { 
+    "id": 4, 
+    "titular": "Ana Martinez", 
+    "tipo": "Cuenta Sueldo", 
+    "saldo_base": 12000, 
+    "cbu": "000044440000", 
+    "alias": "ANA.SUELDO", 
+    "activa": true 
+  }
+]
