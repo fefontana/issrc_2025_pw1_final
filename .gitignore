@@ -1,0 +1,36 @@
+# Dependencias
+node_modules/
+
+# Build de producción
+dist/
+build/
+
+# Archivos de Vite
+.vite/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Configuración del editor
+.vscode/
+.idea/
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+
+# Linux
+*~
