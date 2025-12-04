@@ -62,26 +62,6 @@ function App() {
       </div>
     </div>
 
-    <div className="contenedor-catalogo">
-      <div className="grid-peliculas">
-        {peliculasData
-          .filter((peli) => peli.visible)   // Solo las visibles
-          .map((peli) => (
-            <TarjetaPeli
-              key={peli.id}
-              titulo={peli.titulo}
-              genero={peli.genero}
-              rating={peli.rating}
-              imagen={peli.imagen}
-              duracion={peli.duracion}
-              argumento={peli.descripcion}
-            />
-          ))}
-
-
-
-      </div>
-    </div>
 
       <p className="read-the-docs">
         Click on the Vite and React logos to learn more
