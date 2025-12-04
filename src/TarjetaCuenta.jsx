@@ -1,6 +1,6 @@
 function TarjetaCuenta({ id, titular, tipo, saldo_base, saldoFinal, cbu, alias, activa }) {
 
-    //const saldoFinal = 
+    const saldoFinal = 0;
 
   return (
     <div className="tarjeta-cuenta">
