@@ -22,6 +22,16 @@ import TarjetaPeli from "./TarjetaPeli.jsx"
 function App() {
   const [count, setCount] = useState(0)
 
+  function getMovimientos(idCuenta) {
+    const movs = movimientos.filter(m => m.id_cuenta === idCuenta);
+    return movs.reduce((acc, mov) => acc + mov.monto, 0);
+  }
+
+  function calcularSaldoFinal(cuenta) {
+    const totalMovs = getMovimientos(cuenta.id);
+    return cuenta.saldo_base + totalMovs;
+  }
+
   return (
     <>
       <div>
@@ -33,27 +43,21 @@ function App() {
 
       <h1>Panel de Estado de Cuentas (Home Banking)</h1>
       <div className="grid-cuentas">
-        {cuentas
-          .filter((cuenta) => cuenta.activa)   // Solo las visibles
-          .map((cuenta) => {
-
-                (
-                <TarjetaCuenta
-    
-                  id={cuenta.id}
-                  titular={cuenta.titular}
-                  tipo={cuenta.tipo}
-                  saldo_base={cuenta.saldo_base}
-                  saldoFinal={cuenta.id}
-                  cbu={cuenta.cbu}
-                  alias={cuenta.alias}
-                  activa={cuenta.activa}
-
-                />
-                )
-              }
-            
-            )
+          {cuentas
+            .filter(cuenta => cuenta.activa) // solo cuentas activas
+            .map(cuenta => (
+              <TarjetaCuenta
+                key={cuenta.id}
+                id={cuenta.id}
+                titular={cuenta.titular}
+                tipo={cuenta.tipo}
+                saldo_base={cuenta.saldo_base}
+                saldoFinal={calcularSaldoFinal(cuenta)}
+                cbu={cuenta.cbu}
+                alias={cuenta.alias}
+                activa={cuenta.activa}
+              />
+            ))
           }
       </div>
     </div>
