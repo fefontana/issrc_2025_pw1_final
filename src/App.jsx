@@ -35,20 +35,25 @@ function App() {
       <div className="grid-cuentas">
         {cuentas
           .filter((cuenta) => cuenta.activa)   // Solo las visibles
-          .map((cuenta) => (
-            <TarjetaCuenta
- 
-              id={cuenta.id}
-              titular={cuenta.titular}
-              tipo={cuenta.tipo}
-              saldo_base={cuenta.saldo_base}
-              cbu={cuenta.cbu}
-              alias={cuenta.alias}
-              activa={cuenta.activa}
+          .map((cuenta) => {
 
+                (
+                <TarjetaCuenta
+    
+                  id={cuenta.id}
+                  titular={cuenta.titular}
+                  tipo={cuenta.tipo}
+                  saldo_base={cuenta.saldo_base}
+                  saldoFinal={cuenta.id}
+                  cbu={cuenta.cbu}
+                  alias={cuenta.alias}
+                  activa={cuenta.activa}
 
-            />
-          ))
+                />
+                )
+              }
+            
+            )
           }
       </div>
     </div>
