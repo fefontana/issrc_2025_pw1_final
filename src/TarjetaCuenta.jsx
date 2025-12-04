@@ -1,12 +1,6 @@
-function TarjetaCuenta({ id, titular, tipo, saldo_base, cbu, alias, activa }) {
+function TarjetaCuenta({ id, titular, tipo, saldo_base, saldoFinal, cbu, alias, activa }) {
 
-    "id": 4, 
-    "titular": "Ana Martinez", 
-    "tipo": "Cuenta Sueldo", 
-    "saldo_base": 12000, 
-    "cbu": "000044440000", 
-    "alias": "ANA.SUELDO", 
-    "activa": true 
+    //const saldoFinal = 
 
   return (
     <div className="tarjeta-cuenta">
@@ -14,6 +8,9 @@ function TarjetaCuenta({ id, titular, tipo, saldo_base, cbu, alias, activa }) {
       <h2>{tipo}-Num:{id}-CBU:{cbu}-Alias:{alias}</h2>
       <p>Titular:{titular}</p>
       <p>Saldo: {saldo_base}</p>
+      <p>Saldo Final Calculado: {}</p>
+      <p>StatusActiva: {activa ? "Sí" : "No"}</p>
+      
 
     </div>
   );

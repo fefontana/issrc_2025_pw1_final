@@ -93,6 +93,13 @@ body {
 
 
 /* --------- exame final - homebanking -------- */
+
+.contenedor-cuentas {
+  padding: 20px;
+  text-align: center;
+}
+
+
 .grid-cuentas {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));

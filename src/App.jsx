@@ -29,7 +29,7 @@ function App() {
         <p>Prof. Pablo Arona - Estud. Fernando Fontana</p>
       </div>
 
-    <div className="contenedor-catalogo">
+    <div className="contenedor-cuentas">
 
       <h1>Panel de Estado de Cuentas (Home Banking)</h1>
       <div className="grid-cuentas">
@@ -38,16 +38,22 @@ function App() {
           .map((cuenta) => (
             <TarjetaCuenta
  
+              id={cuenta.id}
               titular={cuenta.titular}
+              tipo={cuenta.tipo}
+              saldo_base={cuenta.saldo_base}
+              cbu={cuenta.cbu}
+              alias={cuenta.alias}
+              activa={cuenta.activa}
+
 
             />
-          ))}
-
-
-
+          ))
+          }
       </div>
+    </div>
 
-
+    <div className="contenedor-catalogo">
       <div className="grid-peliculas">
         {peliculasData
           .filter((peli) => peli.visible)   // Solo las visibles
